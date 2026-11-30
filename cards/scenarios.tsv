@@ -64,4 +64,4 @@ Scenario	Your VPN appliance has a critical zero-day that is actively exploited. 
 Scenario	A wiper disguised as ransomware is destroying domain controllers and endpoints. Paying the ransom would not recover anything.	
 Scenario	A stolen, unencrypted laptop of a board member contains confidential merger documents. It was lost in a taxi two days ago.	
 Scenario	A mailbox rule silently forwards invoices to an external address. Suppliers just reported changed bank details on your payment requests.	
-Scenario	Your company's cloud password manager was breached. Customer data and source code of it were leaked.	
+Scenario	Your company's cloud password manager was breached. Customer data and source code of it were leaked.	https://1password.com/blog/update-on-nov-2026-security-incident
