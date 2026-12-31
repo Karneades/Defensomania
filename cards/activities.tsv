@@ -28,6 +28,7 @@ Prepare	Keep offline or immutable backups and test restores regularly
 Prepare	Maintain an asset and software inventory with owners	
 Prepare	Define legal, insurance and external IR retainer contacts before an incident	
 Prepare	Run tabletop exercises with management and legal	
+Prepare	List who can switch off each AI agent at any hour, and test the switch	Sam B
 Prepare	Joker - invent a new preparation step	
 Prepare	Joker - invent a new preparation step	
 Prepare	Joker - invent a new preparation step	
@@ -69,6 +70,7 @@ Detect	Detect abnormal cloud API activity and new access keys
 Detect	Detect mass downloads or uploads by a single user	
 Detect	Detect deletion or tampering of backups and shadow copies	
 Detect	Detect subdomain takeover by reviewing dangling DNS entries	
+Detect	Compare what an AI agent did with what it was asked to do	Sam B
 Detect	Joker - invent a new detection method	
 Detect	Joker - invent a new detection method	
 Detect	Joker - invent a new detection method	
@@ -117,6 +119,8 @@ Respond	Reset the krbtgt account password twice
 Respond	Quarantine a malicious email campaign from all mailboxes	
 Respond	Verify supplier bank detail changes through a known phone number	
 Respond	Remote wipe a lost or stolen device	
+Respond	Take one permission away from an AI agent and keep the rest running	Sam B
+Respond	List every change made with a misused account or token	Sam B
 Respond	Joker - invent a new respond action	
 Respond	Joker - invent a new respond action	
 Respond	Joker - invent a new respond action	

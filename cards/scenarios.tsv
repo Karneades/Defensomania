@@ -65,3 +65,6 @@ Scenario	A wiper disguised as ransomware is destroying domain controllers and en
 Scenario	A stolen, unencrypted laptop of a board member contains confidential merger documents. It was lost in a taxi two days ago.	
 Scenario	A mailbox rule silently forwards invoices to an external address. Suppliers just reported changed bank details on your payment requests.	
 Scenario	Your company's cloud password manager was breached. Customer data and source code of it were leaked.	
+Scenario	A customer email with hidden instructions made your AI support agent pay out 200 refunds. It runs under an employee's login and is still answering other customers.	Sam B
+Scenario	Your coding agent opened a pull request nobody asked for. A package's README told it to. The package's code is clean, and 12 of your projects use it.	Sam B
+Scenario	An AI assistant emailed your customer list to an outside address. The log shows an employee approved it, one of 60 approvals that hour. They don't remember it.	Sam B
